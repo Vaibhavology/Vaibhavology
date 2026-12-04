@@ -1,23 +1,56 @@
+
 <!-- VAIBHAV.OS | TERMINAL PROFILE -->
-<p align="center"><img src="./assets/terminal.svg" width="100%" alt="VAIBHAV.dev Terminal"/></p>
-<p align="center"><img src="./assets/neofetch.svg" width="100%" alt="Neofetch Developer Dashboard"/></p>
+
+<p align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="VAIBHAV.dev Terminal"/>
+</p>
+
+<p align="center">
+  <img src="./assets/neofetch.svg" width="100%" alt="Neofetch Developer Dashboard"/>
+</p>
 
 ### `❯ ls ~/tech-stack`
 
 **Languages**
-<p><img src="https://skillicons.dev/icons?i=java,cpp,python,js&theme=dark" alt="Languages"/></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,cpp,python,js&theme=dark" alt="Languages"/>
+</p>
 
 **Frontend**
-<p><img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark" alt="Frontend"/></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark" alt="Frontend"/>
+</p>
 
-**Backend & Databases**
-<p><img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,postgres,supabase,sqlite&theme=dark" alt="Backend & Databases"/></p>
+**Backend & APIs**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi&theme=dark" alt="Backend and APIs"/>
+</p>
 
-**Cloud & Developer Tools**
-<p><img src="https://skillicons.dev/icons?i=aws,gcp,vercel,git,github,githubactions,vscode&theme=dark" alt="Cloud & Developer Tools"/></p>
+**Databases & Caching**
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,redis&theme=dark" alt="Databases and Caching"/>
+</p>
 
-**AI, Computer Vision & IoT**
-<p><img src="https://skillicons.dev/icons?i=opencv,arduino&theme=dark" alt="AI, Computer Vision & IoT"/></p>
+**Cloud & DevOps**
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,vercel,docker,nginx,git,github,githubactions&theme=dark" alt="Cloud and DevOps"/>
+</p>
+
+**AI & Computer Vision**
+<p>
+  <img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="Computer Vision"/>
+</p>
+
+**Embedded Systems & IoT**
+<p>
+  <img src="https://skillicons.dev/icons?i=arduino,c,cpp&theme=dark" alt="Embedded Systems"/>
+  <img src="https://img.shields.io/badge/ESP32-161b22?style=for-the-badge&logo=espressif&logoColor=3fb950" alt="ESP32"/>
+</p>
+
+**Development Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Development Tools"/>
+</p>
 
 ```yaml
 AI:
@@ -25,23 +58,62 @@ AI:
   - Multi-Agent Systems
   - Prompt Engineering
   - Gemini AI
+  - YOLOv8
   - Computer Vision
   - Intelligent Automation
+
+Embedded Systems:
+  - ESP32
+  - Embedded C/C++
+  - Microcontroller Programming
+  - Sensor Integration
+  - IoT Communication
+
+System Engineering:
+  - System Design
+  - Redis Caching
+  - Concurrent Processing
+  - Rate Limiting
+  - Task Scheduling
+  - REST API Architecture
 ```
 
 ---
+
 ### `❯ ls ~/projects --featured`
 
-<p align="center"><a href="https://github.com/Vaibhavology/tradingXtra"><img src="./assets/tradingxtra.svg" width="100%" alt="TradingXtra: AI Quantitative Trading Terminal. Next.js | FastAPI | Gemini | PostgreSQL. Multi-Agent Engine / Expected Value Modeling"/></a></p>
-<p align="center"><a href="https://tradingxtra.vercel.app/"><img src="https://img.shields.io/badge/Live_Application-161b22?style=for-the-badge&logo=vercel&logoColor=3fb950" alt="TradingXtra live application"/></a></p>
-<p align="center"><a href="https://github.com/Vaibhavology/Aerostream.AI"><img src="./assets/aerostream.svg" width="100%" alt="AeroStream AI: High-Performance Video Automation. Python | Flask | FFmpeg | AWS. SJF Scheduling / NVENC / Token Bucket"/></a></p>
-<p align="center"><a href="https://aerostreamai.duckdns.org/"><img src="https://img.shields.io/badge/Live_Application-161b22?style=for-the-badge&logo=vercel&logoColor=3fb950" alt="AeroStream AI live application"/></a></p>
-<p align="center"><a href="https://github.com/Vaibhavology/FalconAI"><img src="./assets/falcon.svg" width="100%" alt="Falcon AI: Intelligent Surveillance Platform. Python | YOLOv8 | OpenCV | ESP32. Object Tracking / Incident Management"/></a></p>
-<p align="center"><a href="https://github.com/Vaibhavology/Project_Veyron"><img src="./assets/veyron.svg" width="100%" alt="Project Veyron: Driver Drowsiness Detection System. FastAPI | OpenCV | dlib | PostgreSQL. Facial Landmarks / Real-Time IoT Alerts"/></a></p>
+<p align="center">
+  <a href="https://github.com/Vaibhavology/tradingXtra">
+    <img src="./assets/tradingxtra.svg" width="100%" alt="TradingXtra - AI Quantitative Trading Terminal"/>
+  </a>
+</p>
 
-<p align="center"><a href="https://github.com/Vaibhavology?tab=repositories"><img src="https://img.shields.io/badge/Explore-All_Repositories-3fb950?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="All repositories"/></a></p>
+<p align="center">
+  <a href="https://github.com/Vaibhavology/Aerostream.AI">
+    <img src="./assets/aerostream.svg" width="100%" alt="AeroStream AI - High-Performance Video Automation"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Vaibhavology/FalconAI">
+    <img src="./assets/falcon.svg" width="100%" alt="Falcon AI - Intelligent Surveillance Platform"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Vaibhavology/Project_Veyron">
+    <img src="./assets/veyron.svg" width="100%" alt="Project Veyron - Driver Drowsiness Detection System"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Vaibhavology?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-All_Repositories-3fb950?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="All Repositories"/>
+  </a>
+</p>
 
 ---
+
 ### `❯ cat achievements.log`
 
 ```bash
@@ -57,17 +129,13 @@ AI:
 ### `❯ git log --stats`
 
 <p align="center">
-  <img width="100%" src="https://streak-stats.demolab.com?user=Vaibhavology&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E"/>
+  <img width="100%" src="https://streak-stats.demolab.com?user=Vaibhavology&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub Contribution Statistics"/>
 </p>
 
 ---
 
-<p align="center"><img width="100%" src="https://streak-stats.demolab.com?user=Vaibhavology&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="Contribution streak"/></p>
-
----
-
----
 ### `❯ ./contributions.sh`
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vaibhavology/Vaibhavology/output/github-snake.svg"/>
@@ -77,15 +145,26 @@ AI:
 </p>
 
 ---
+
 ### `❯ ./connect.sh`
+
 <p align="center">
-  <a href="https://vaibhavology.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=3fb950" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/vaibhavology"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=3fb950" alt="LinkedIn"/></a>
-  <a href="https://github.com/Vaibhavology"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=3fb950" alt="GitHub"/></a>
+  <a href="https://vaibhavology.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=3fb950" alt="Portfolio"/>
+  </a>
+  <a href="https://linkedin.com/in/vaibhavology">
+    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=3fb950" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Vaibhavology">
+    <img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=3fb950" alt="GitHub"/>
+  </a>
 </p>
 
 ---
-<p align="center"><img src="https://komarev.com/ghpvc/?username=Vaibhavology&label=SYSTEM+VISITORS&color=3fb950&style=flat-square" alt="Profile visitors"/></p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Vaibhavology&label=SYSTEM+VISITORS&color=3fb950&style=flat-square" alt="Profile Visitors"/>
+</p>
 
 ```bash
 vaibhav@github:~$ echo "Build. Automate. Optimize."
