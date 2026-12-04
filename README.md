@@ -1,5 +1,5 @@
 <!-- VAIBHAV.OS | TERMINAL PROFILE -->
-<p align="center"><img src="./assets/terminal.svg" width="100%" alt="VAIBHAV.OS Terminal"/></p>
+<p align="center"><img src="./assets/terminal.svg" width="100%" alt="VAIBHAV.dev Terminal"/></p>
 <p align="center"><img src="./assets/neofetch.svg" width="100%" alt="Neofetch Developer Dashboard"/></p>
 
 ### `❯ ls ~/tech-stack`
