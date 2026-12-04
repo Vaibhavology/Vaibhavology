@@ -53,11 +53,15 @@ AI:
 ```
 
 ---
+
 ### `❯ git log --stats`
+
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vaibhavology&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&icon_color=3fb950" alt="GitHub stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhavology&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9" alt="Top languages"/>
+  <img width="100%" src="https://streak-stats.demolab.com?user=Vaibhavology&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E"/>
 </p>
+
+---
+
 <p align="center"><img width="100%" src="https://streak-stats.demolab.com?user=Vaibhavology&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="Contribution streak"/></p>
 
 ---
