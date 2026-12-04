@@ -126,13 +126,7 @@ System Engineering:
 
 ---
 
-### `❯ git log --stats`
 
-<p align="center">
-  <img width="100%" src="https://streak-stats.demolab.com?user=Vaibhavology&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub Contribution Statistics"/>
-</p>
-
----
 
 ### `❯ ./contributions.sh`
 
