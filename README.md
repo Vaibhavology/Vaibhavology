@@ -121,6 +121,22 @@ AI:
 
 ---
 
+<!-- CONTRIBUTION SNAKE -->
+
+### `❯ ./contributions.sh`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vaibhavology/Vaibhavology/output/github-snake.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vaibhavology/Vaibhavology/output/github-snake-light.svg"/>
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Vaibhavology/Vaibhavology/output/github-snake.svg" width="100%"/>
+  </picture>
+</p>
+
+---
+
+
+
 <!-- CONNECT -->
 
 ### `❯ ./connect.sh`
