@@ -1,0 +1,160 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="790" viewBox="0 0 850 790">
+
+  <style>
+    text {
+      font-family: 'JetBrains Mono', Consolas, monospace;
+    }
+
+    .green { fill: #3fb950; }
+    .muted { fill: #8b949e; }
+    .white { fill: #e6edf3; }
+
+    .cursor {
+      animation: blink 1s infinite;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Terminal window -->
+  <rect x="1" y="1" width="848" height="788"
+        rx="12" fill="#0d1117" stroke="#30363d"/>
+
+  <!-- Title bar -->
+  <path d="M13 1 H837 Q849 1 849 13 V40 H1 V13 Q1 1 13 1"
+        fill="#161b22"/>
+
+  <circle cx="23" cy="21" r="6" fill="#ff5f57"/>
+  <circle cx="43" cy="21" r="6" fill="#febc2e"/>
+  <circle cx="63" cy="21" r="6" fill="#28c840"/>
+
+  <text x="425" y="26" text-anchor="middle"
+        font-size="13" class="muted">
+    vaibhav@github: ~/projects
+  </text>
+
+  <!-- Terminal command -->
+  <text x="25" y="70" font-size="15" class="green">
+    $ ls -la ~/projects
+  </text>
+
+  <text x="25" y="94" font-size="13" class="muted">
+    total 4 directories
+  </text>
+
+  <!-- PROJECT 01: TradingXtra -->
+  <rect x="25" y="115" width="800" height="145"
+        rx="8" fill="#161b22" stroke="#30363d"/>
+
+  <text x="45" y="145" font-size="21"
+        font-weight="bold" class="green">
+    01. TradingXtra
+  </text>
+
+  <text x="805" y="145" text-anchor="end"
+        font-size="12" class="muted">
+    QUANTITATIVE SYSTEMS
+  </text>
+
+  <text x="45" y="174" font-size="14" class="white">
+    AI-powered quantitative trading terminal for Indian markets.
+  </text>
+
+  <text x="45" y="199" font-size="13" class="muted">
+    Stack: Next.js | FastAPI | Gemini AI | PostgreSQL
+  </text>
+
+  <text x="45" y="235" font-size="13" class="green">
+    [FEATURE] Multi-agent engine, 7-factor scoring and paper trading
+  </text>
+
+  <!-- PROJECT 02: AeroStream AI -->
+  <rect x="25" y="275" width="800" height="145"
+        rx="8" fill="#161b22" stroke="#30363d"/>
+
+  <text x="45" y="305" font-size="21"
+        font-weight="bold" class="green">
+    02. AeroStream AI
+  </text>
+
+  <text x="805" y="305" text-anchor="end"
+        font-size="12" class="muted">
+    AI AUTOMATION
+  </text>
+
+  <text x="45" y="334" font-size="14" class="white">
+    Intelligent content automation and publishing system.
+  </text>
+
+  <text x="45" y="359" font-size="13" class="muted">
+    Stack: Python | AI | FFmpeg | Automation
+  </text>
+
+  <text x="45" y="395" font-size="13" class="green">
+    [IMPACT] Supporting production of 10+ videos weekly
+  </text>
+
+  <!-- PROJECT 03: Falcon AI -->
+  <rect x="25" y="435" width="800" height="145"
+        rx="8" fill="#161b22" stroke="#30363d"/>
+
+  <text x="45" y="465" font-size="21"
+        font-weight="bold" class="green">
+    03. Falcon AI
+  </text>
+
+  <text x="805" y="465" text-anchor="end"
+        font-size="12" class="muted">
+    COMPUTER VISION
+  </text>
+
+  <text x="45" y="494" font-size="14" class="white">
+    AI-powered intelligent intrusion detection system.
+  </text>
+
+  <text x="45" y="519" font-size="13" class="muted">
+    Stack: Python | YOLOv8 | Flask | Computer Vision
+  </text>
+
+  <text x="45" y="555" font-size="13" class="green">
+    [FEATURE] Detection and incident lifecycle management
+  </text>
+
+  <!-- PROJECT 04: Project Veyron -->
+  <rect x="25" y="595" width="800" height="145"
+        rx="8" fill="#161b22" stroke="#30363d"/>
+
+  <text x="45" y="625" font-size="21"
+        font-weight="bold" class="green">
+    04. Project Veyron
+  </text>
+
+  <text x="805" y="625" text-anchor="end"
+        font-size="12" class="muted">
+    IOT / COMPUTER VISION
+  </text>
+
+  <text x="45" y="654" font-size="14" class="white">
+    Real-time driver drowsiness detection and alert system.
+  </text>
+
+  <text x="45" y="679" font-size="13" class="muted">
+    Stack: Python | OpenCV | FastAPI | ESP32 | PostgreSQL
+  </text>
+
+  <text x="45" y="715" font-size="13" class="green">
+    [FEATURE] Facial landmark analysis and IoT-integrated alerts
+  </text>
+
+  <!-- Terminal prompt -->
+  <text x="25" y="769" font-size="14" class="green">
+    vaibhav@github:~/projects$
+  </text>
+
+  <rect x="250" y="756" width="8" height="15"
+        class="cursor" fill="#3fb950"/>
+
+</svg>
