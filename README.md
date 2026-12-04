@@ -3,10 +3,9 @@
 
 # VAIBHAV.OS
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=650&lines=Initializing+VAIBHAV.OS...;Software+Developer;Full+Stack+Development;AI+Automation;System+Design)
-
+<div align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="VAIBHAV.OS Terminal"/>
 </div>
-
 ```bash
 [ OK ] System initialized
 [ OK ] Developer profile loaded
