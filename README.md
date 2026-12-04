@@ -65,8 +65,6 @@ AI:
 <p align="center"><img width="100%" src="https://streak-stats.demolab.com?user=Vaibhavology&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="Contribution streak"/></p>
 
 ---
-### `❯ git activity --graph`
-<p align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Vaibhavology&bg_color=0d1117&color=3fb950&line=3fb950&point=c9d1d9&area=true&hide_border=true" alt="Activity graph"/></p>
 
 ---
 ### `❯ ./contributions.sh`
